@@ -12,57 +12,57 @@
 		},
 		"metadata": {
 			"checksums": {
-				"ruleset_1": "aa1638b3b21558b11543b0ccb83d5a89",
+				"ruleset_1": "5ac5a04838196976240147daf2541aca",
 				"ruleset_10": "fe31a1118242d0bd15b3b3cdbb09c5e9",
 				"ruleset_103": "c0575edbb5dbf5b3bfab22d365933099",
-				"ruleset_105": "df37a4c6dee45c3235403aa0cc2a3fc5",
-				"ruleset_108": "f97e6fe25df11ae981f88fc7385996e7",
-				"ruleset_109": "53fed0c0e7f62748aaa9e24c7385b909",
-				"ruleset_11": "a2bb43aa629d9beaffecef65351a594c",
-				"ruleset_110": "6c865a5b63407053f51c4d1f1014cb40",
-				"ruleset_111": "b61a205cae64263437027cf9d8ae7a3c",
-				"ruleset_112": "62c316ca5f82ad36a36037dd846e6e80",
+				"ruleset_105": "11c65230d84ff328da11bf5d040ccca1",
+				"ruleset_108": "f007f64776cc02209cbc1ba7ae0e6315",
+				"ruleset_109": "e249559e2c316755d88cc8d521ac3019",
+				"ruleset_11": "be432249d529ef6ba72a8b1e487789d8",
+				"ruleset_110": "a83d4fd156ef058b7e5121aa11d0df71",
+				"ruleset_111": "bdd7695f66e96d79bf7171bc7762322d",
+				"ruleset_112": "69629d7df6c735cd8ac3b0bcdee198b4",
 				"ruleset_114": "4c5b5ceb2438c6046da39b4d362c386f",
-				"ruleset_120": "5ce05002b3de83ed7a468b299c3fa0b0",
-				"ruleset_13": "20fc2f79a1f5221c06c289e1f36923b7",
-				"ruleset_16": "9a2fb3b68acef22412659f2f136e39fb",
-				"ruleset_17": "e1427da27142218efdac506c5e10c3f1",
-				"ruleset_18": "1145d11f3e42f9a2701d7b333a665889",
-				"ruleset_19": "9ef4a31221eafffcf9edaa6936272a4d",
-				"ruleset_2": "d032a32c6770efbf3a32682274edcbd1",
-				"ruleset_20": "6135525eb53cb1c2b019320d66e70605",
-				"ruleset_202": "9a2362908ffce7e18e44b0873ac0233d",
-				"ruleset_203": "cb62ec3562125e30b5448ab9e0f652ef",
-				"ruleset_208": "3d791d29f8c6d862abcda5340679eb3f",
-				"ruleset_21": "8578d16235783759a52b9fd7c9fb8e97",
-				"ruleset_214": "89ce8d98f2910869ece023ffbcd67f24",
-				"ruleset_216": "d32aa46c18ecae9fdf9a46301c5f22df",
-				"ruleset_217": "f0847e8e674d3f31588c72c3b2ead210",
+				"ruleset_120": "84f837540d58d5e11e7a94dc184dd3da",
+				"ruleset_13": "d5253692c2e7c2f6642a979ab573e464",
+				"ruleset_16": "7309f77f9189eb1bc5c1f37ae6876cb5",
+				"ruleset_17": "955f48919b6a6e05eb021a0618f2cf4a",
+				"ruleset_18": "106b338afd5c670150d1994422e9b404",
+				"ruleset_19": "f005ff35b946a28ef65c7decc13c9081",
+				"ruleset_2": "39c4a960a8aaf82140272d1d2a0ddd58",
+				"ruleset_20": "25f45bc2bfc676cbd2bcc732c3d2ff01",
+				"ruleset_202": "8043da866812ddb0b44fb63c3006552b",
+				"ruleset_203": "2c47bfc8b8e3c19f8fffae3314e9be71",
+				"ruleset_208": "e68df5e5960e05e6286ac26eeca9a5ee",
+				"ruleset_21": "2641f3e6f251908b3e034469ebb487aa",
+				"ruleset_214": "5ae62d6a21a26d51eccf50fa3fa72d82",
+				"ruleset_216": "677f8333345f5b139d199a0721ea1066",
+				"ruleset_217": "c239ea84cb7ff815eb3a1050ac9322b1",
 				"ruleset_218": "00c917b85a1861e6cf2d42f8d37b4d2d",
-				"ruleset_22": "cf6ed478ff2a42a90b0ab9ab29eb58a6",
-				"ruleset_224": "ac677e9ae91f228d8ff515a627d57818",
-				"ruleset_227": "9e1c31a861cf9b9640938bf4fd4a4c41",
-				"ruleset_23": "a13556d405c322e884dd62ef13432482",
-				"ruleset_233": "c9684c703eb9002d59ddda39a0617fab",
-				"ruleset_235": "37e7f9a44a604c63d09af7b5a85072e4",
-				"ruleset_243": "ded67a4b3423b08afe090b537c5a8392",
-				"ruleset_249": "366293cf28089eb6755e7c45e0d10541",
-				"ruleset_25": "983db7363fdbcc8331e17fbcb17f03ce",
-				"ruleset_252": "591475efe0bf944d5e8382816a463ffe",
-				"ruleset_253": "46cfcb1380026b1c3cbdde1e812039e0",
-				"ruleset_254": "4e29197a710c4a67ce2b81b1e7cac1c3",
-				"ruleset_255": "3a8ec3665cbb9e99fe4567de2b4c1a67",
-				"ruleset_256": "72daf70a18e9beb8e76085e215ed6c51",
-				"ruleset_257": "e2c732a8e7d0cb3b1c30c80d45483058",
-				"ruleset_259": "abe98ab5e9072277dea27f6fcd15e418",
-				"ruleset_260": "a6f7df497529f4dbc48e9be8f3a9f9e2",
-				"ruleset_3": "387a58fd81033c03d0d102fc5a17123d",
-				"ruleset_4": "e7e2d95523fd56b481afc3d2a976abec",
+				"ruleset_22": "bf2d499c35bf481e4efaaf7754454382",
+				"ruleset_224": "7387191f0734c86d121e555444468f39",
+				"ruleset_227": "04ba0a0b2414fac417983b58e1efb634",
+				"ruleset_23": "0262508b305c802ca9ad62980ba8ed20",
+				"ruleset_233": "2f61cc26ab550539a090a82d76f0847d",
+				"ruleset_235": "05ab84b34b22f5afda71bc329ab51291",
+				"ruleset_243": "248117f33eb80e35b32fb8808f63a05e",
+				"ruleset_249": "3497d31ae3d623c8b682d18d9238b66b",
+				"ruleset_25": "b61c7bd6105d802b64c919e519f2092e",
+				"ruleset_252": "e6fb64191eb317443c867df4bb733252",
+				"ruleset_253": "ee79424f444bb3162274da328c8f0942",
+				"ruleset_254": "0c4a36ed75fd77b5bcba2b8c4581cad4",
+				"ruleset_255": "4128aca2c831fb7bb7f4c6cb382df227",
+				"ruleset_256": "c44f6d8a7069c6d035d1180840e211c9",
+				"ruleset_257": "1d3affeac24e89324856834ffad590ff",
+				"ruleset_259": "f71508ffc444c61198da55f5f06712ce",
+				"ruleset_260": "c6849be81f684e49ec0233912b7693e9",
+				"ruleset_3": "fb53c3bfc8812ab796b451a226bf586a",
+				"ruleset_4": "3d8c73bbe97ca717a15dcdf4affadef7",
 				"ruleset_5": "91cc0dec9cc6de91a21e3100da53029f",
-				"ruleset_6": "cb3954d7e6f6e23a53cb653ac9f83454",
-				"ruleset_7": "d03cc08d43b2a461c82fe7fd9b1572d5",
-				"ruleset_8": "d5b9403df95d13dd5e85e9d75336912f",
-				"ruleset_9": "3f9b4c3c6baefcf8c4d7917ed8838505"
+				"ruleset_6": "3fc33e58172e65306bcca5ce34f7cc65",
+				"ruleset_7": "32c749508670034e745993767e9a6ede",
+				"ruleset_8": "50e48784d4ff68f769c72c24f1a45a0c",
+				"ruleset_9": "3b95890399f4852361063fe1819b986c"
 			},
 			"additionalProperties": {
 				"metadata": {
@@ -407,8 +407,8 @@
 							"groupId": 1,
 							"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/2.txt",
 							"trustLevel": "full",
-							"version": "2.4.97.2",
-							"timeUpdated": "2026-10-13T13:14:13+0000",
+							"version": "2.5.9.71",
+							"timeUpdated": "2026-12-06T22:06:47+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -430,8 +430,8 @@
 							"groupId": 2,
 							"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/3.txt",
 							"trustLevel": "full",
-							"version": "2.1.13.44",
-							"timeUpdated": "2026-10-13T11:06:48+0000",
+							"version": "2.1.17.16",
+							"timeUpdated": "2026-12-06T21:07:34+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -451,8 +451,8 @@
 							"groupId": 3,
 							"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/4.txt",
 							"trustLevel": "full",
-							"version": "2.1.33.86",
-							"timeUpdated": "2026-10-13T13:14:36+0000",
+							"version": "2.1.36.18",
+							"timeUpdated": "2026-12-04T11:07:52+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -492,8 +492,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/6.txt",
 							"trustLevel": "full",
-							"version": "2.0.54.12",
-							"timeUpdated": "2026-10-12T17:05:48+0000",
+							"version": "2.0.55.7",
+							"timeUpdated": "2026-12-04T18:09:38+0000",
 							"deprecated": false,
 							"languages": [
 								"de"
@@ -517,8 +517,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/7.txt",
 							"trustLevel": "full",
-							"version": "2.0.77.44",
-							"timeUpdated": "2026-10-13T11:06:58+0000",
+							"version": "2.0.79.2",
+							"timeUpdated": "2026-12-06T02:10:44+0000",
 							"deprecated": false,
 							"languages": [
 								"ja"
@@ -541,8 +541,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/8.txt",
 							"trustLevel": "full",
-							"version": "2.0.9.47",
-							"timeUpdated": "2026-10-07T11:05:38+0000",
+							"version": "2.0.9.53",
+							"timeUpdated": "2026-12-02T23:10:09+0000",
 							"deprecated": false,
 							"languages": [
 								"nl"
@@ -567,8 +567,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/9.txt",
 							"trustLevel": "full",
-							"version": "2.0.36.3",
-							"timeUpdated": "2026-10-13T12:09:24+0000",
+							"version": "2.0.36.61",
+							"timeUpdated": "2026-12-04T13:09:04+0000",
 							"deprecated": false,
 							"languages": [
 								"es",
@@ -611,8 +611,8 @@
 							"groupId": 1,
 							"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/11.txt",
 							"trustLevel": "full",
-							"version": "2.0.72.68",
-							"timeUpdated": "2026-10-13T13:14:51+0000",
+							"version": "2.0.73.87",
+							"timeUpdated": "2026-12-04T09:10:04+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -635,8 +635,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/13.txt",
 							"trustLevel": "full",
-							"version": "2.0.68.95",
-							"timeUpdated": "2026-10-13T11:07:06+0000",
+							"version": "2.0.70.52",
+							"timeUpdated": "2026-12-06T18:09:20+0000",
 							"deprecated": false,
 							"languages": [
 								"tr"
@@ -660,8 +660,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/16.txt",
 							"trustLevel": "full",
-							"version": "2.0.57.97",
-							"timeUpdated": "2026-10-13T11:07:20+0000",
+							"version": "2.0.58.45",
+							"timeUpdated": "2026-12-04T18:09:57+0000",
 							"deprecated": false,
 							"languages": [
 								"fr"
@@ -691,12 +691,13 @@
 								"ext_android_cb"
 							],
 							"trustLevel": "full",
-							"version": "2.0.14.72",
-							"timeUpdated": "2026-10-13T12:09:45+0000",
+							"version": "2.0.14.87",
+							"timeUpdated": "2026-11-18T10:09:15+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
-								2
+								2,
+								10
 							],
 							"downloadUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/17.txt",
 							"filterId": 17
@@ -711,8 +712,8 @@
 							"groupId": 4,
 							"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/18.txt",
 							"trustLevel": "full",
-							"version": "2.0.96.72",
-							"timeUpdated": "2026-10-13T13:15:12+0000",
+							"version": "2.1.1.31",
+							"timeUpdated": "2026-12-05T18:09:17+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -733,8 +734,8 @@
 							"groupId": 4,
 							"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/19.txt",
 							"trustLevel": "full",
-							"version": "2.0.85.22",
-							"timeUpdated": "2026-10-13T13:15:14+0000",
+							"version": "2.0.89.29",
+							"timeUpdated": "2026-12-04T20:09:10+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -755,8 +756,8 @@
 							"groupId": 4,
 							"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/20.txt",
 							"trustLevel": "full",
-							"version": "2.0.33.2",
-							"timeUpdated": "2026-10-13T10:07:56+0000",
+							"version": "2.0.34.78",
+							"timeUpdated": "2026-12-04T20:09:10+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -777,8 +778,8 @@
 							"groupId": 4,
 							"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/21.txt",
 							"trustLevel": "full",
-							"version": "2.0.49.18",
-							"timeUpdated": "2026-10-13T12:09:51+0000",
+							"version": "2.0.51.0",
+							"timeUpdated": "2026-12-04T21:07:52+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -799,8 +800,8 @@
 							"groupId": 4,
 							"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/22.txt",
 							"trustLevel": "full",
-							"version": "2.0.15.18",
-							"timeUpdated": "2026-10-13T10:07:57+0000",
+							"version": "2.0.15.83",
+							"timeUpdated": "2026-12-03T18:12:04+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -821,8 +822,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/23.txt",
 							"trustLevel": "full",
-							"version": "2.0.9.39",
-							"timeUpdated": "2026-10-13T13:15:17+0000",
+							"version": "2.0.9.69",
+							"timeUpdated": "2026-12-03T12:14:31+0000",
 							"deprecated": false,
 							"languages": [
 								"uk"
@@ -846,8 +847,8 @@
 							"groupId": 2,
 							"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/25.txt",
 							"trustLevel": "full",
-							"version": "2.0.0.10",
-							"timeUpdated": "2026-10-06T17:05:47+0000",
+							"version": "2.0.0.12",
+							"timeUpdated": "2026-11-12T17:08:47+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -892,8 +893,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://raw.githubusercontent.com/tomasko126/easylistczechandslovak/master/filters.txt",
 							"trustLevel": "high",
-							"version": "2.0.3.35",
-							"timeUpdated": "2026-09-14T12:45:10+0000",
+							"version": "2.0.3.36",
+							"timeUpdated": "2026-11-06T20:35:12+0000",
 							"deprecated": false,
 							"languages": [
 								"cs",
@@ -919,8 +920,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://raw.githubusercontent.com/easylist/EasyListHebrew/master/EasyListHebrew.txt",
 							"trustLevel": "high",
-							"version": "2.0.6.59",
-							"timeUpdated": "2026-10-12T09:05:30+0000",
+							"version": "2.0.6.78",
+							"timeUpdated": "2026-11-27T16:35:11+0000",
 							"deprecated": false,
 							"languages": [
 								"he"
@@ -944,8 +945,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 							"trustLevel": "high",
-							"version": "2.1.99.39",
-							"timeUpdated": "2026-10-13T12:57:59+0000",
+							"version": "2.2.2.44",
+							"timeUpdated": "2026-12-06T20:34:37+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -966,8 +967,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://raw.githubusercontent.com/EasyList-Lithuania/easylist_lithuania/master/easylistlithuania.txt",
 							"trustLevel": "high",
-							"version": "2.0.3.0",
-							"timeUpdated": "2026-10-08T16:47:06+0000",
+							"version": "2.0.3.1",
+							"timeUpdated": "2026-12-04T20:35:20+0000",
 							"deprecated": false,
 							"languages": [
 								"lt"
@@ -991,8 +992,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://raw.githubusercontent.com/Latvian-List/adblock-latvian/master/lists/latvian-list.txt",
 							"trustLevel": "high",
-							"version": "2.0.0.68",
-							"timeUpdated": "2026-05-14T09:21:19+0000",
+							"version": "2.0.0.69",
+							"timeUpdated": "2026-12-05T16:34:54+0000",
 							"deprecated": false,
 							"languages": [
 								"lv"
@@ -1016,8 +1017,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 							"trustLevel": "high",
-							"version": "2.1.99.39",
-							"timeUpdated": "2026-10-13T12:57:59+0000",
+							"version": "2.2.2.44",
+							"timeUpdated": "2026-12-06T20:34:39+0000",
 							"deprecated": false,
 							"languages": [
 								"ar"
@@ -1063,8 +1064,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://raw.githubusercontent.com/realodix/AdBlockID/main/dist/adblockid.adfl.txt",
 							"trustLevel": "high",
-							"version": "2.0.30.73",
-							"timeUpdated": "2026-10-12T20:46:07+0000",
+							"version": "2.0.31.15",
+							"timeUpdated": "2026-12-06T20:34:45+0000",
 							"deprecated": false,
 							"languages": [
 								"id"
@@ -1087,8 +1088,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://raw.githubusercontent.com/easylist-thailand/easylist-thailand/master/subscription/easylist-thailand.txt",
 							"trustLevel": "high",
-							"version": "2.0.0.32",
-							"timeUpdated": "2026-09-02T16:37:11+0000",
+							"version": "2.0.0.35",
+							"timeUpdated": "2026-10-19T16:42:37+0000",
 							"deprecated": false,
 							"languages": [
 								"th"
@@ -1111,8 +1112,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://filters.hufilter.hu/hufilter-adguard.txt",
 							"trustLevel": "high",
-							"version": "2.0.5.38",
-							"timeUpdated": "2026-10-12T13:14:02+0000",
+							"version": "2.0.5.44",
+							"timeUpdated": "2026-11-25T16:34:58+0000",
 							"deprecated": false,
 							"languages": [
 								"hu"
@@ -1137,8 +1138,8 @@
 							"groupId": 5,
 							"subscriptionUrl": "https://urlhaus-filter.pages.dev/urlhaus-filter-ag-online.txt",
 							"trustLevel": "low",
-							"version": "2.1.9.98",
-							"timeUpdated": "2026-10-13T12:58:22+0000",
+							"version": "2.1.9.99",
+							"timeUpdated": "2026-10-14T01:08:34+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -1158,8 +1159,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn_adguard.txt",
 							"trustLevel": "high",
-							"version": "2.0.46.30",
-							"timeUpdated": "2026-10-13T04:52:38+0000",
+							"version": "2.0.47.23",
+							"timeUpdated": "2026-12-06T04:35:22+0000",
 							"deprecated": false,
 							"languages": [
 								"vi"
@@ -1182,8 +1183,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt",
 							"trustLevel": "high",
-							"version": "2.0.16.69",
-							"timeUpdated": "2026-10-09T16:45:55+0000",
+							"version": "2.0.16.87",
+							"timeUpdated": "2026-12-05T16:35:24+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -1203,8 +1204,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/cookies_filters/adblock_cookies.txt",
 							"trustLevel": "high",
-							"version": "2.0.5.58",
-							"timeUpdated": "2026-10-09T12:54:20+0000",
+							"version": "2.0.5.59",
+							"timeUpdated": "2026-10-30T12:41:12+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -1248,8 +1249,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/224.txt",
 							"trustLevel": "full",
-							"version": "2.1.67.38",
-							"timeUpdated": "2026-10-13T13:15:28+0000",
+							"version": "2.1.70.93",
+							"timeUpdated": "2026-12-06T15:07:21+0000",
 							"deprecated": false,
 							"languages": [
 								"zh"
@@ -1273,8 +1274,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://cdn.jsdelivr.net/npm/@filteringdev/filterslists-ko@latest/dist/filterslist-AdGuard-classic.txt",
 							"trustLevel": "high",
-							"version": "2.0.25.72",
-							"timeUpdated": "2026-10-13T08:55:14+0000",
+							"version": "2.0.26.42",
+							"timeUpdated": "2026-12-05T00:47:56+0000",
 							"deprecated": false,
 							"languages": [
 								"ko"
@@ -1298,8 +1299,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://raw.githubusercontent.com/finnish-easylist-addition/finnish-easylist-addition/gh-pages/Finland_adb.txt",
 							"trustLevel": "high",
-							"version": "2.0.13.13",
-							"timeUpdated": "2026-10-12T20:46:51+0000",
+							"version": "2.0.13.27",
+							"timeUpdated": "2026-11-22T20:35:31+0000",
 							"deprecated": false,
 							"languages": [
 								"fi"
@@ -1316,14 +1317,14 @@
 							"name": "Persian filter",
 							"description": "Filter list for blocking ads and trackers on websites in Persian.",
 							"timeAdded": "2022-06-14T16:28:16+0000",
-							"homepage": "https://github.com/MasterKia/PersianBlocker/",
+							"homepage": "https://github.com/PersianBlocker/PersianBlocker/",
 							"expires": 864000,
 							"displayNumber": 2,
 							"groupId": 7,
-							"subscriptionUrl": "https://raw.githubusercontent.com/MasterKia/PersianBlocker/main/PersianBlocker.txt",
+							"subscriptionUrl": "https://raw.githubusercontent.com/PersianBlocker/PersianBlocker/main/PersianBlocker.txt",
 							"trustLevel": "high",
-							"version": "2.0.6.35",
-							"timeUpdated": "2026-06-17T13:45:02+0000",
+							"version": "2.0.6.40",
+							"timeUpdated": "2026-11-30T20:35:37+0000",
 							"deprecated": false,
 							"languages": [
 								"fa",
@@ -1350,8 +1351,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Filter.txt",
 							"trustLevel": "high",
-							"version": "2.0.25.61",
-							"timeUpdated": "2026-10-13T08:55:22+0000",
+							"version": "2.0.26.2",
+							"timeUpdated": "2026-12-06T08:35:12+0000",
 							"deprecated": false,
 							"languages": [
 								"sv"
@@ -1377,8 +1378,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/NorwegianExperimentalList%20alternate%20versions/NordicFiltersAdGuard.txt",
 							"trustLevel": "high",
-							"version": "2.0.8.57",
-							"timeUpdated": "2026-10-13T01:22:59+0000",
+							"version": "2.0.8.61",
+							"timeUpdated": "2026-11-28T08:35:51+0000",
 							"deprecated": false,
 							"languages": [
 								"no",
@@ -1408,8 +1409,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/SerboCroatianList.txt",
 							"trustLevel": "high",
-							"version": "2.0.0.84",
-							"timeUpdated": "2026-10-09T20:45:08+0000",
+							"version": "2.0.0.85",
+							"timeUpdated": "2026-12-01T12:48:19+0000",
 							"deprecated": false,
 							"languages": [
 								"sr",
@@ -1434,8 +1435,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 							"trustLevel": "low",
-							"version": "2.0.92.70",
-							"timeUpdated": "2026-10-13T12:58:50+0000",
+							"version": "2.0.95.75",
+							"timeUpdated": "2026-12-06T20:35:31+0000",
 							"deprecated": false,
 							"languages": [
 								"hi"
@@ -1458,8 +1459,8 @@
 							"groupId": 7,
 							"subscriptionUrl": "https://raw.githubusercontent.com/RandomAdversary/Macedonian-adBlock-Filters/master/Filters",
 							"trustLevel": "low",
-							"version": "2.0.0.15",
-							"timeUpdated": "2026-09-19T12:40:50+0000",
+							"version": "2.0.0.16",
+							"timeUpdated": "2026-11-24T04:36:06+0000",
 							"deprecated": false,
 							"languages": [
 								"mk"
@@ -1482,8 +1483,8 @@
 							"groupId": 5,
 							"subscriptionUrl": "https://malware-filter.gitlab.io/malware-filter/phishing-filter-ag.txt",
 							"trustLevel": "low",
-							"version": "2.0.17.91",
-							"timeUpdated": "2026-10-13T12:58:54+0000",
+							"version": "2.0.18.97",
+							"timeUpdated": "2026-12-06T12:36:29+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -1502,8 +1503,8 @@
 							"groupId": 5,
 							"subscriptionUrl": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/adguard.txt",
 							"trustLevel": "low",
-							"version": "2.0.9.15",
-							"timeUpdated": "2026-10-13T08:55:32+0000",
+							"version": "2.0.9.68",
+							"timeUpdated": "2026-12-06T08:35:23+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -1522,8 +1523,8 @@
 							"groupId": 5,
 							"subscriptionUrl": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/badware.txt",
 							"trustLevel": "low",
-							"version": "2.0.12.87",
-							"timeUpdated": "2026-10-13T12:58:55+0000",
+							"version": "2.0.13.34",
+							"timeUpdated": "2026-12-05T16:35:55+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -1542,8 +1543,8 @@
 							"groupId": 5,
 							"subscriptionUrl": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareAdGuard.txt",
 							"trustLevel": "low",
-							"version": "2.0.0.28",
-							"timeUpdated": "2026-10-04T06:11:33+0000",
+							"version": "2.0.0.33",
+							"timeUpdated": "2026-11-21T16:35:42+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -1562,8 +1563,8 @@
 							"groupId": 4,
 							"subscriptionUrl": "https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt",
 							"trustLevel": "high",
-							"version": "2.0.2.61",
-							"timeUpdated": "2026-10-13T12:58:57+0000",
+							"version": "2.0.3.71",
+							"timeUpdated": "2026-12-06T16:35:04+0000",
 							"deprecated": false,
 							"languages": [],
 							"tags": [
@@ -1574,8 +1575,8 @@
 						}
 					]
 				},
-				"version": "5.0.20261013160024",
-				"versionTimestampMs": 1791907224000
+				"version": "5.0.20261207004145",
+				"versionTimestampMs": 1796604105000
 			}
 		}
 	}
